@@ -1,0 +1,47 @@
+body {
+
+    background-color: #faf4d3;
+
+    color: #0c1618;
+
+    font-size: x-large;
+
+    font-family: "Share Tech", sans-serif;
+
+    font-weight: 500;
+
+}
+
+.red_text {
+
+    color: red;
+
+}
+
+.border {
+
+    border-style: dotted;
+
+    border-width: 4px;
+
+    border-color: #004643;
+
+    margin: 10px;
+
+    padding: 30px;
+
+}
+
+.top {
+
+    background-color: #004643;
+
+    color: #faf4d3;
+
+    text-align: center;
+
+    font-size: xx-large;
+
+    font-weight: 900;
+
+}
