@@ -1,3 +1,5 @@
+
+
 body {
 
     background-color: #faf4d3;
@@ -10,11 +12,23 @@ body {
 
     font-weight: 500;
 
+    margin: 0px;
+
 }
+
+.main_text {
+
+    padding: 0.5%;
+
+
+}
+
 
 .red_text {
 
     color: red;
+
+    padding: 0.5%;
 
 }
 
@@ -26,9 +40,9 @@ body {
 
     border-color: #004643;
 
-    margin: 10px;
+    margin: 2%;
 
-    padding: 30px;
+    padding: 3%;
 
 }
 
@@ -43,5 +57,49 @@ body {
     font-size: xx-large;
 
     font-weight: 900;
+
+    margin: 0px;
+
+}
+
+.red {
+
+    width: 100px;
+
+    height: 100px;
+
+    background-color: red;
+
+    margin: 5px;
+
+    display: inline-block;
+
+}
+
+.green {
+
+    width: 100px;
+
+    height: 100px;
+
+    background-color: green;
+
+    margin: 5px;
+
+    display: inline-block;
+
+}
+
+.blue {
+
+    width: 100px;
+
+    height: 100px;
+
+    background-color: blue;
+
+    margin: 5px;
+
+    display: inline-block;
 
 }
